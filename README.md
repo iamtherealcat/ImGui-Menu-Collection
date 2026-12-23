@@ -6,6 +6,8 @@
   <a href="#menus">Menus</a> &nbsp;·&nbsp; <a href="#loaders">Loaders</a> &nbsp;·&nbsp; <a href="#build">Build on Windows</a>
 </p>
 
+> ⭐ I update this README whenever I publish a new ImGui menu or loader. If you like the collection, **star this repository** so you can find it again easily.
+
 Check out [my other repositories](https://github.com/iamtherealcat?tab=repositories) for more Dear ImGui projects. Click any preview to open the source code, or choose **Showcase** to see the animations on YouTube.
 
 ## Menus
