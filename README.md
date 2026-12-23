@@ -1,0 +1,118 @@
+<h1 align="center">ImGui Menu Collection</h1>
+<p align="center">
+  <strong>Code Engine</strong> · 10 menus · 3 loader interfaces · C++ · DirectX 11
+</p>
+<p align="center">
+  <a href="#menus">Menus</a> &nbsp;·&nbsp; <a href="#loaders">Loaders</a> &nbsp;·&nbsp; <a href="#build">Build on Windows</a>
+</p>
+
+Check out [my other repositories](https://github.com/iamtherealcat?tab=repositories) for more Dear ImGui projects. Click any preview to open the source code, or choose **Showcase** to see the animations on YouTube.
+
+## Menus
+
+<table>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/iamtherealcat/ExteriumV3"><img src="https://raw.githubusercontent.com/iamtherealcat/ExteriumV3/main/docs/preview.jpg" width="100%" alt="Exterium V3 menu with dockable sidebar and gradients"></a></td>
+<td width="50%" valign="middle">
+<h3><a href="https://github.com/iamtherealcat/ExteriumV3">Exterium V3</a></h3>
+<p>Dock the sidebar at the top or on the left, rearrange tabs and pick two colors for the gradient.</p>
+<p><a href="https://github.com/iamtherealcat/ExteriumV3">Source code</a> · <a href="https://www.youtube.com/watch?v=I1qpu3v1vuE">Showcase</a></p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/iamtherealcat/Aster"><img src="https://raw.githubusercontent.com/iamtherealcat/Aster/main/docs/preview.jpg" width="100%" alt="Aster menu with draggable cards and themes"></a><br>
+<strong><a href="https://github.com/iamtherealcat/Aster">Aster</a></strong><br>
+<sub>Draggable cards and themes</sub><br>
+<a href="https://github.com/iamtherealcat/Aster">Source code</a> · <a href="https://www.youtube.com/watch?v=-s1_7RI1Oto">Showcase</a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/iamtherealcat/Senses"><img src="https://raw.githubusercontent.com/iamtherealcat/Senses/main/docs/preview.png" width="100%" alt="Senses menu with silk background and 3d preview"></a><br>
+<strong><a href="https://github.com/iamtherealcat/Senses">Senses</a></strong><br>
+<sub>Silk background and 3D preview</sub><br>
+<a href="https://github.com/iamtherealcat/Senses">Source code</a> · <a href="https://www.youtube.com/watch?v=WwWIJjpK-fU">Showcase</a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/iamtherealcat/Strata"><img src="https://raw.githubusercontent.com/iamtherealcat/Strata/main/docs/preview.png" width="100%" alt="Strata menu with glass panels and radial tabs"></a><br>
+<strong><a href="https://github.com/iamtherealcat/Strata">Strata</a></strong><br>
+<sub>Glass panels and radial tabs</sub><br>
+<a href="https://github.com/iamtherealcat/Strata">Source code</a> · <a href="https://www.youtube.com/watch?v=aHj4J3Hz55k">Showcase</a>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/iamtherealcat/Euphoria"><img src="https://raw.githubusercontent.com/iamtherealcat/Euphoria/main/docs/preview.png" width="100%" alt="Euphoria menu with drag-and-drop 3d editor"></a><br>
+<strong><a href="https://github.com/iamtherealcat/Euphoria">Euphoria</a></strong><br>
+<sub>Drag-and-drop 3D editor</sub><br>
+<a href="https://github.com/iamtherealcat/Euphoria">Source code</a> · <a href="https://www.youtube.com/watch?v=pLTiaT1Gucw">Showcase</a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/iamtherealcat/AmidoneV2"><img src="https://raw.githubusercontent.com/iamtherealcat/AmidoneV2/main/docs/preview.png" width="100%" alt="Amidone V2 menu with marble panels and movable labels"></a><br>
+<strong><a href="https://github.com/iamtherealcat/AmidoneV2">Amidone V2</a></strong><br>
+<sub>Marble panels and movable labels</sub><br>
+<a href="https://github.com/iamtherealcat/AmidoneV2">Source code</a> · <a href="https://www.youtube.com/watch?v=PPWoJmJ_3pw">Showcase</a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/iamtherealcat/Important"><img src="https://raw.githubusercontent.com/iamtherealcat/Important/main/docs/preview.png" width="100%" alt="Important menu with day and night themes"></a><br>
+<strong><a href="https://github.com/iamtherealcat/Important">Important</a></strong><br>
+<sub>Day and night themes</sub><br>
+<a href="https://github.com/iamtherealcat/Important">Source code</a> · <a href="https://www.youtube.com/watch?v=bNrCMHTZzDI">Showcase</a>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/iamtherealcat/BlitzCC"><img src="https://raw.githubusercontent.com/iamtherealcat/BlitzCC/main/docs/preview.png" width="100%" alt="BLITZ.CC menu with three layouts and an animated cat"></a><br>
+<strong><a href="https://github.com/iamtherealcat/BlitzCC">BLITZ.CC</a></strong><br>
+<sub>Three layouts and an animated cat</sub><br>
+<a href="https://github.com/iamtherealcat/BlitzCC">Source code</a> · <a href="https://www.youtube.com/watch?v=snOvKw21KL8">Showcase</a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/iamtherealcat/Atrax"><img src="https://raw.githubusercontent.com/iamtherealcat/Atrax/main/docs/preview.png" width="100%" alt="Atrax menu with collapsible header and sliders"></a><br>
+<strong><a href="https://github.com/iamtherealcat/Atrax">Atrax</a></strong><br>
+<sub>Collapsible header and sliders</sub><br>
+<a href="https://github.com/iamtherealcat/Atrax">Source code</a> · <a href="https://www.youtube.com/watch?v=zRlJ0w7Ye2Y">Showcase</a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/iamtherealcat/Mentality"><img src="https://raw.githubusercontent.com/iamtherealcat/Mentality/main/docs/preview.png" width="100%" alt="Mentality menu with sliding tabs and interactive particles"></a><br>
+<strong><a href="https://github.com/iamtherealcat/Mentality">Mentality</a></strong><br>
+<sub>Sliding tabs and interactive particles</sub><br>
+<a href="https://github.com/iamtherealcat/Mentality">Source code</a> · <a href="https://www.youtube.com/watch?v=GYSI-ihYP6I">Showcase</a>
+</td>
+</tr>
+</table>
+
+## Loaders
+
+<table>
+<tr>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/iamtherealcat/Vanguard"><img src="https://raw.githubusercontent.com/iamtherealcat/Vanguard/main/docs/preview.png" width="100%" alt="Vanguard interface with animated login and library"></a><br>
+<strong><a href="https://github.com/iamtherealcat/Vanguard">Vanguard</a></strong><br>
+<sub>Animated login and library</sub><br>
+<a href="https://github.com/iamtherealcat/Vanguard">Source code</a> · <a href="https://www.youtube.com/watch?v=zkgjC9QfjO8">Showcase</a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/iamtherealcat/Lunacy"><img src="https://raw.githubusercontent.com/iamtherealcat/Lunacy/main/docs/preview.png" width="100%" alt="Lunacy interface with particles and product details"></a><br>
+<strong><a href="https://github.com/iamtherealcat/Lunacy">Lunacy</a></strong><br>
+<sub>Particles and product details</sub><br>
+<a href="https://github.com/iamtherealcat/Lunacy">Source code</a> · <a href="https://www.youtube.com/watch?v=BRTusXdYzE8">Showcase</a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/iamtherealcat/BlitzGG"><img src="https://raw.githubusercontent.com/iamtherealcat/BlitzGG/main/docs/preview.png" width="100%" alt="BLITZ.CC Loader interface with login and card carousel"></a><br>
+<strong><a href="https://github.com/iamtherealcat/BlitzGG">BLITZ.CC Loader</a></strong><br>
+<sub>Login and card carousel</sub><br>
+<a href="https://github.com/iamtherealcat/BlitzGG">Source code</a> · <a href="https://www.youtube.com/watch?v=sc1mx4e2zdU">Showcase</a>
+</td>
+</tr>
+</table>
+
+## Build
+
+1. Open a project above and choose **Code → Download ZIP** or clone its repository.
+2. Extract the full project, including its fonts and assets. Open the `.sln` file in Visual Studio 2026 with **Desktop development with C++** installed.
+3. Select **Release | x64** and press **Ctrl+F5**.
+
+These independent UI recreations run locally with sample data. The loader screens simulate login and launch flows. Each repository includes its own build instructions and design credits.
