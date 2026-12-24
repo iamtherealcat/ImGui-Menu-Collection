@@ -1,6 +1,6 @@
 <h1 align="center">ImGui Menu Collection</h1>
 <p align="center">
-  <strong>Code Engine</strong> · 10 menus · 3 loader interfaces · C++ · DirectX 11
+  <strong>Code Engine</strong> · 13 menus · 3 loader interfaces · C++ · DirectX 11
 </p>
 <p align="center">
   <a href="#menus">Menus</a> &nbsp;·&nbsp; <a href="#loaders">Loaders</a> &nbsp;·&nbsp; <a href="#build">Build on Windows</a>
@@ -24,6 +24,26 @@ Check out [my other repositories](https://github.com/iamtherealcat?tab=repositor
 </table>
 
 <table>
+<tr>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/iamtherealcat/Veltrium"><img src="https://raw.githubusercontent.com/iamtherealcat/Veltrium/main/docs/preview.jpg" width="100%" alt="Veltrium menu with translucent controls over green and purple light trails"></a><br>
+<strong><a href="https://github.com/iamtherealcat/Veltrium">Veltrium</a></strong><br>
+<sub>Frosted glass and a glowing cursor trail</sub><br>
+<a href="https://github.com/iamtherealcat/Veltrium">Source code</a> · <a href="https://www.youtube.com/watch?v=I2YbzNVBLRI">Showcase</a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/iamtherealcat/Opium"><img src="https://raw.githubusercontent.com/iamtherealcat/Opium/main/docs/preview.jpg" width="100%" alt="Opium menu with black glass panels and a chrome logo"></a><br>
+<strong><a href="https://github.com/iamtherealcat/Opium">Opium</a></strong><br>
+<sub>Black glass and animated switches</sub><br>
+<a href="https://github.com/iamtherealcat/Opium">Source code</a> · <a href="https://www.youtube.com/watch?v=hVVEaUNT5h4">Showcase</a>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/iamtherealcat/RestoolsCS2"><img src="https://raw.githubusercontent.com/iamtherealcat/RestoolsCS2/main/docs/preview.jpg" width="100%" alt="Restools CS2 menu with a red ASCII eye and a character preview"></a><br>
+<strong><a href="https://github.com/iamtherealcat/RestoolsCS2">Restools CS2</a></strong><br>
+<sub>Cursor-tracking ASCII eye and curve editor</sub><br>
+<a href="https://github.com/iamtherealcat/RestoolsCS2">Source code</a> · <a href="https://www.youtube.com/watch?v=CgU54Tbe1p8">Showcase</a>
+</td>
+</tr>
 <tr>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/iamtherealcat/Aster"><img src="https://raw.githubusercontent.com/iamtherealcat/Aster/main/docs/preview.jpg" width="100%" alt="Aster menu with draggable cards and themes"></a><br>
