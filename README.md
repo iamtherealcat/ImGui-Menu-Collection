@@ -1,6 +1,6 @@
 <h1 align="center">ImGui Menu Collection</h1>
 <p align="center">
-  <strong>Code Engine</strong> · 13 menus · 3 loader interfaces · C++ · DirectX 11
+  <strong>Code Engine</strong> · 13 menus · 5 loader interfaces · C++ · DirectX 11
 </p>
 <p align="center">
   <a href="#menus">Menus</a> &nbsp;·&nbsp; <a href="#loaders">Loaders</a> &nbsp;·&nbsp; <a href="#build">Build on Windows</a>
@@ -107,6 +107,23 @@ Check out [my other repositories](https://github.com/iamtherealcat?tab=repositor
 </table>
 
 ## Loaders
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/iamtherealcat/Q"><img src="https://raw.githubusercontent.com/iamtherealcat/Q/main/docs/preview.jpg" width="100%" alt="Q loader with a chrome logo and a painted library poster"></a><br>
+<strong><a href="https://github.com/iamtherealcat/Q">Q</a></strong><br>
+<sub>Liquid metal, interactive particles and shattering pages</sub><br>
+<a href="https://github.com/iamtherealcat/Q">Source code</a> · <a href="https://www.youtube.com/watch?v=FZpCvcZY718">Showcase</a>
+</td>
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/iamtherealcat/UNI"><img src="https://raw.githubusercontent.com/iamtherealcat/UNI/main/docs/preview.jpg" width="100%" alt="UNI loader with a backlit keyboard and key binding cards"></a><br>
+<strong><a href="https://github.com/iamtherealcat/UNI">UNI</a></strong><br>
+<sub>Animated setup, on-screen keyboard and live preview</sub><br>
+<a href="https://github.com/iamtherealcat/UNI">Source code</a> · <a href="https://www.youtube.com/watch?v=3pMxfcW9h4Q">Showcase</a>
+</td>
+</tr>
+</table>
 
 <table>
 <tr>
