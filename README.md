@@ -1,6 +1,6 @@
 <h1 align="center">ImGui Menu Collection</h1>
 <p align="center">
-  <strong>Code Engine</strong> · 13 menus · 5 loader interfaces · C++ · DirectX 11
+  <strong>Code Engine</strong> · 13 menus · 9 loader interfaces · C++ · DirectX 11
 </p>
 <p align="center">
   <a href="#menus">Menus</a> &nbsp;·&nbsp; <a href="#loaders">Loaders</a> &nbsp;·&nbsp; <a href="#build">Build on Windows</a>
@@ -107,6 +107,40 @@ Check out [my other repositories](https://github.com/iamtherealcat?tab=repositor
 </table>
 
 ## Loaders
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/iamtherealcat/Glitch"><img src="https://raw.githubusercontent.com/iamtherealcat/Glitch/main/docs/preview.jpg" width="100%" alt="Glitch loader with rotating cards and a light theme"></a><br>
+<strong><a href="https://github.com/iamtherealcat/Glitch">Glitch</a></strong><br>
+<sub>Rotating gallery, light and dark themes, editable profile</sub><br>
+<a href="https://github.com/iamtherealcat/Glitch">Source code</a> · <a href="https://www.youtube.com/watch?v=Jl3VvQserlw">Showcase</a>
+</td>
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/iamtherealcat/Octagon"><img src="https://raw.githubusercontent.com/iamtherealcat/Octagon/main/docs/preview.jpg" width="100%" alt="Octagon sign-in with an illuminated tunnel"></a><br>
+<strong><a href="https://github.com/iamtherealcat/Octagon">Octagon</a></strong><br>
+<sub>Animated tunnel, six game cards and a video player</sub><br>
+<a href="https://github.com/iamtherealcat/Octagon">Source code</a> · <a href="https://www.youtube.com/watch?v=gYoQbepq-2g">Showcase</a>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/iamtherealcat/Destruction"><img src="https://raw.githubusercontent.com/iamtherealcat/Destruction/main/docs/preview.jpg" width="100%" alt="Destruction with six illustrated game cards"></a><br>
+<strong><a href="https://github.com/iamtherealcat/Destruction">Destruction</a></strong><br>
+<sub>Pin game cards and expand the built-in video player</sub><br>
+<a href="https://github.com/iamtherealcat/Destruction">Source code</a> · <a href="https://www.youtube.com/watch?v=RDVXR0SpuKY">Showcase</a>
+</td>
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/iamtherealcat/Atlanta"><img src="https://raw.githubusercontent.com/iamtherealcat/Atlanta/main/docs/preview.jpg" width="100%" alt="Atlanta sign-in with a real-time fluid trail"></a><br>
+<strong><a href="https://github.com/iamtherealcat/Atlanta">Atlanta</a></strong><br>
+<sub>Paint with the cursor and switch between eight profiles</sub><br>
+<a href="https://github.com/iamtherealcat/Atlanta">Source code</a> · <a href="https://www.youtube.com/watch?v=ZqQfInlGgs0">Showcase</a>
+</td>
+</tr>
+</table>
 
 <table>
 <tr>
