@@ -1,6 +1,6 @@
 <h1 align="center">ImGui Menu Collection</h1>
 <p align="center">
-  <strong>Code Engine</strong> · 13 menus · 9 loader interfaces · C++ · DirectX 11
+  <strong>Code Engine</strong> · 15 menus · 9 loader interfaces · C++ · DirectX 11
 </p>
 <p align="center">
   <a href="#menus">Menus</a> &nbsp;·&nbsp; <a href="#loaders">Loaders</a> &nbsp;·&nbsp; <a href="#build">Build on Windows</a>
@@ -11,6 +11,23 @@
 Check out [my other repositories](https://github.com/iamtherealcat?tab=repositories) for more Dear ImGui projects. Click any preview to open the source code, or choose **Showcase** to see the animations on YouTube.
 
 ## Menus
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/iamtherealcat/Nautilus"><img src="https://raw.githubusercontent.com/iamtherealcat/Nautilus/main/docs/preview.jpg" width="100%" alt="Nautilus settings with a turquoise color spectrum"></a><br>
+<strong><a href="https://github.com/iamtherealcat/Nautilus">Nautilus</a></strong><br>
+<sub>Dot color picker, animated theme transitions and a movable HUD</sub><br>
+<a href="https://github.com/iamtherealcat/Nautilus">Source code</a> · <a href="https://www.youtube.com/watch?v=ISXhGKbod4Q">Showcase</a>
+</td>
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/iamtherealcat/Restools"><img src="https://raw.githubusercontent.com/iamtherealcat/Restools/main/docs/preview.jpg" width="100%" alt="Restools with a 3D character and a snowy sunset"></a><br>
+<strong><a href="https://github.com/iamtherealcat/Restools">Restools</a></strong><br>
+<sub>Interactive 3D previews, weather controls and weapon materials</sub><br>
+<a href="https://github.com/iamtherealcat/Restools">Source code</a> · <a href="https://www.youtube.com/watch?v=RLC0wKSCQRY">Showcase</a>
+</td>
+</tr>
+</table>
 
 <table>
 <tr>
