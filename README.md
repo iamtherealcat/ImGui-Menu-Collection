@@ -18,7 +18,7 @@ Check out [my other repositories](https://github.com/iamtherealcat?tab=repositor
 <td width="50%" valign="middle">
 <h3><a href="https://github.com/iamtherealcat/StandoffSkins">Standoff 2 Skin Viewer</a></h3>
 <p>Browse 328 skins, rotate the 3D models and try stickers and charms. Switch to a first-person view to inspect a finish in motion.</p>
-<p><a href="https://github.com/iamtherealcat/StandoffSkins">Source code</a></p>
+<p><a href="https://github.com/iamtherealcat/StandoffSkins">Source code</a> · <a href="https://streamable.com/lf4sfm">Showcase</a></p>
 </td>
 </tr>
 </table>
@@ -35,7 +35,7 @@ Check out [my other repositories](https://github.com/iamtherealcat?tab=repositor
 <a href="https://github.com/iamtherealcat/Restools"><img src="https://raw.githubusercontent.com/iamtherealcat/Restools/main/docs/preview.jpg" width="100%" alt="Restools with a 3D character and a snowy sunset"></a><br>
 <strong><a href="https://github.com/iamtherealcat/Restools">Restools</a></strong><br>
 <sub>Interactive 3D previews, weather controls and weapon materials</sub><br>
-<a href="https://github.com/iamtherealcat/Restools">Source code</a> · <a href="https://www.youtube.com/watch?v=RLC0wKSCQRY">Showcase</a>
+<a href="https://github.com/iamtherealcat/Restools">Source code</a> · <a href="https://streamable.com/da8v2t">Showcase</a>
 </td>
 </tr>
 </table>
@@ -69,7 +69,7 @@ Check out [my other repositories](https://github.com/iamtherealcat?tab=repositor
 <a href="https://github.com/iamtherealcat/RestoolsCS2"><img src="https://raw.githubusercontent.com/iamtherealcat/RestoolsCS2/main/docs/preview.jpg" width="100%" alt="Restools CS2 menu with a red ASCII eye and a character preview"></a><br>
 <strong><a href="https://github.com/iamtherealcat/RestoolsCS2">Restools CS2</a></strong><br>
 <sub>Cursor-tracking ASCII eye and curve editor</sub><br>
-<a href="https://github.com/iamtherealcat/RestoolsCS2">Source code</a> · <a href="https://www.youtube.com/watch?v=CgU54Tbe1p8">Showcase</a>
+<a href="https://github.com/iamtherealcat/RestoolsCS2">Source code</a> · <a href="https://streamable.com/ty6zty">Showcase</a>
 </td>
 </tr>
 <tr>
@@ -142,7 +142,7 @@ Check out [my other repositories](https://github.com/iamtherealcat?tab=repositor
 <td width="50%" valign="middle">
 <h3><a href="https://github.com/iamtherealcat/Fluensia">Fluensia Loader</a></h3>
 <p>Browse the game carousel, try the local sign-in and follow the launch animation into a glass interface with four animated skies.</p>
-<p><a href="https://github.com/iamtherealcat/Fluensia">Source code</a></p>
+<p><a href="https://github.com/iamtherealcat/Fluensia">Source code</a> · <a href="https://streamable.com/exjkla">Showcase</a></p>
 </td>
 </tr>
 </table>
