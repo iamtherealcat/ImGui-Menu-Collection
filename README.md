@@ -1,6 +1,6 @@
 <h1 align="center">ImGui Menu Collection</h1>
 <p align="center">
-  <strong>Code Engine</strong> · 15 menus · 9 loader interfaces · C++ · DirectX 11
+  <strong>Code Engine</strong> · 16 menus · 10 loader interfaces · C++ · DirectX 11
 </p>
 <p align="center">
   <a href="#menus">Menus</a> &nbsp;·&nbsp; <a href="#loaders">Loaders</a> &nbsp;·&nbsp; <a href="#build">Build on Windows</a>
@@ -8,9 +8,20 @@
 
 > ⭐ I update this README whenever I publish a new ImGui menu or loader. If you like the collection, **star this repository** so you can find it again easily.
 
-Check out [my other repositories](https://github.com/iamtherealcat?tab=repositories) for more Dear ImGui projects. Click any preview to open the source code, or choose **Showcase** to see the animations on YouTube.
+Check out [my other repositories](https://github.com/iamtherealcat?tab=repositories) for more Dear ImGui projects. Click any preview to open the source code, or choose **Showcase** where available to see the animations.
 
 ## Menus
+
+<table>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/iamtherealcat/StandoffSkins"><img src="https://raw.githubusercontent.com/iamtherealcat/StandoffSkins/main/docs/preview.jpg" width="100%" alt="Standoff 2 Skin Viewer menu with the AKR Sketch and a charm drawer"></a></td>
+<td width="50%" valign="middle">
+<h3><a href="https://github.com/iamtherealcat/StandoffSkins">Standoff 2 Skin Viewer</a></h3>
+<p>Browse 328 skins, rotate the 3D models and try stickers and charms. Switch to a first-person view to inspect a finish in motion.</p>
+<p><a href="https://github.com/iamtherealcat/StandoffSkins">Source code</a></p>
+</td>
+</tr>
+</table>
 
 <table>
 <tr>
@@ -124,6 +135,17 @@ Check out [my other repositories](https://github.com/iamtherealcat?tab=repositor
 </table>
 
 ## Loaders
+
+<table>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/iamtherealcat/Fluensia"><img src="https://raw.githubusercontent.com/iamtherealcat/Fluensia/main/docs/preview.jpg" width="100%" alt="Fluensia loader with a glass sign-in panel, game cards and pixel clouds"></a></td>
+<td width="50%" valign="middle">
+<h3><a href="https://github.com/iamtherealcat/Fluensia">Fluensia Loader</a></h3>
+<p>Browse the game carousel, try the local sign-in and follow the launch animation into a glass interface with four animated skies.</p>
+<p><a href="https://github.com/iamtherealcat/Fluensia">Source code</a></p>
+</td>
+</tr>
+</table>
 
 <table>
 <tr>
