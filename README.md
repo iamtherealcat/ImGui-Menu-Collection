@@ -1,6 +1,6 @@
 <h1 align="center">ImGui Menu Collection</h1>
 <p align="center">
-  <strong>Code Engine</strong> · 16 menus · 10 loader interfaces · C++ · DirectX 11
+  <strong>Code Engine</strong> · 18 menus · 10 loader interfaces · C++ · DirectX 11
 </p>
 <p align="center">
   <a href="#menus">Menus</a> &nbsp;·&nbsp; <a href="#loaders">Loaders</a> &nbsp;·&nbsp; <a href="#build">Build on Windows</a>
@@ -11,6 +11,23 @@
 Check out [my other repositories](https://github.com/iamtherealcat?tab=repositories) for more Dear ImGui projects. Click any preview to open the source code, or choose **Showcase** where available to see the animations.
 
 ## Menus
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/iamtherealcat/TripleCrone"><img src="https://raw.githubusercontent.com/iamtherealcat/TripleCrone/main/docs/preview.jpg" width="100%" alt="TripleCrone menu with blue controls and draggable labels around a 3D character"></a><br>
+<strong><a href="https://github.com/iamtherealcat/TripleCrone">TripleCrone</a></strong><br>
+<sub>Drag-and-drop labels, a rotating 3D preview and animated controls</sub><br>
+<a href="https://github.com/iamtherealcat/TripleCrone">Source code</a> · <a href="https://www.youtube.com/watch?v=ajaPlDhq2fw">Showcase</a>
+</td>
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/iamtherealcat/Sopranos"><img src="https://raw.githubusercontent.com/iamtherealcat/Sopranos/main/docs/preview.jpg" width="100%" alt="Sopranos in dark mode with a color picker and a floating character preview"></a><br>
+<strong><a href="https://github.com/iamtherealcat/Sopranos">Sopranos</a></strong><br>
+<sub>Circular theme transitions, four noir backgrounds and a floating 3D preview</sub><br>
+<a href="https://github.com/iamtherealcat/Sopranos">Source code</a> · <a href="https://www.youtube.com/watch?v=H6b3B7_S7a0">Showcase</a>
+</td>
+</tr>
+</table>
 
 <table>
 <tr>
