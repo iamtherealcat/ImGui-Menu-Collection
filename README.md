@@ -1,6 +1,6 @@
 <h1 align="center">ImGui Menu Collection</h1>
 <p align="center">
-  <strong>Code Engine</strong> · 18 menus · 10 loader interfaces · C++ · DirectX 11
+  <strong>Code Engine</strong> · 20 menus · 11 loader interfaces · C++ · DirectX 11
 </p>
 <p align="center">
   <a href="#menus">Menus</a> &nbsp;·&nbsp; <a href="#loaders">Loaders</a> &nbsp;·&nbsp; <a href="#build">Build on Windows</a>
@@ -11,6 +11,23 @@
 Check out [my other repositories](https://github.com/iamtherealcat?tab=repositories) for more Dear ImGui projects. Click any preview to open the source code, or choose **Showcase** where available to see the animations.
 
 ## Menus
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/iamtherealcat/KHMenu"><img src="https://raw.githubusercontent.com/iamtherealcat/KHMenu/main/docs/preview.jpg" width="100%" alt="KH Menu with floating navigation and a line figure"></a><br>
+<strong><a href="https://github.com/iamtherealcat/KHMenu">KH Menu</a></strong><br>
+<sub>Floating dock, animated tabs and an interactive preview</sub><br>
+<a href="https://github.com/iamtherealcat/KHMenu">Source code</a> · <a href="https://www.youtube.com/watch?v=3hylejFmkLs">Showcase</a>
+</td>
+<td align="center" valign="top" width="50%">
+<a href="https://github.com/iamtherealcat/KHClassic"><img src="https://raw.githubusercontent.com/iamtherealcat/KHClassic/main/docs/preview.jpg" width="100%" alt="KH Classic keyboard menu with a brush-lettered header"></a><br>
+<strong><a href="https://github.com/iamtherealcat/KHClassic">KH Classic</a></strong><br>
+<sub>Keyboard navigation, a moving selection bar and live color themes</sub><br>
+<a href="https://github.com/iamtherealcat/KHClassic">Source code</a> · <a href="https://www.youtube.com/shorts/qdPk56F-LXY">Showcase</a>
+</td>
+</tr>
+</table>
 
 <table>
 <tr>
@@ -152,6 +169,17 @@ Check out [my other repositories](https://github.com/iamtherealcat?tab=repositor
 </table>
 
 ## Loaders
+
+<table>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/iamtherealcat/Eclipse"><img src="https://raw.githubusercontent.com/iamtherealcat/Eclipse/main/docs/preview.jpg" width="100%" alt="Eclipse sign-in and game library"></a></td>
+<td width="50%" valign="middle">
+<h3><a href="https://github.com/iamtherealcat/Eclipse">Eclipse Loader</a></h3>
+<p>Explore a liquid chrome sign-in screen, a carousel of six game cards and a frosted launch dialog.</p>
+<p><a href="https://github.com/iamtherealcat/Eclipse">Source code</a> · <a href="https://www.youtube.com/watch?v=85d0FqWaM30">Showcase</a></p>
+</td>
+</tr>
+</table>
 
 <table>
 <tr>
